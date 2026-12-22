@@ -1,0 +1,6 @@
+{
+  "name": "FileConvert",
+  "description": "Rasmlarni brauzer ichida tez va xavfsiz konvertatsiya qilish, siqish va tahrirlash uchun onlayn platforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
